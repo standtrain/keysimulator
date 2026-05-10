@@ -1,0 +1,21 @@
+{
+  "theme": "dark",
+  "auto_save": true,
+  "delay": 0.01,
+  "countdown": 3,
+  "en_delay": 0.01,
+  "cn_delay": 0.01,
+  "line_delay": 0.1,
+  "batch_delay": 0.1,
+  "sleep_interval": 500,
+  "sleep_duration": 0.1,
+  "recent_files": [],
+  "chunk_size": 150,
+  "max_retry": 3,
+  "retry_delay": 0.1,
+  "batch_update_interval": 10,
+  "enable_progress_batch": true,
+  "error_tolerance": 0.05,
+  "enable_unicode_optimization": true,
+  "max_file_size": 50000
+}
